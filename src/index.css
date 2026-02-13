@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@layer base{
+    :root{
+        --primary-color: #000000; 
+        --secondary-color: #0000ff; 
+        --secondary-color-light: rgb(147, 146, 146); 
+
+        --bg-primary: #000000;
+        --bg-secondary: #171A1F;
+        --bg-tertiary: #1E2128;
+        --bg-tertiaryy:#0a0a0a;
+    }
+
+    body{
+        font-size: 62.5%;
+        font-family: 'Montserrat', sans-serif;
+        background-color: var(--bg-primary);
+    }
+}
